@@ -1,0 +1,23 @@
+backend:
+  name: github
+  repo: wqy123455/wqy123455.github.io 
+  branch: main 
+  base_url: https://decap-cms-oauth.netlify.app
+  auth_endpoint: /auth
+  client_id: Ov23lixQ3tbNXs4Szieg
+
+media_folder: "source/images" # 图片保存路径
+public_folder: "/images" # 图片访问路径
+
+collections:
+  - name: "posts"
+    label: "文章"
+    folder: "source/_posts" # 文章存放的文件夹
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "标题", name: "title", widget: "string" }
+      - { label: "日期", name: "date", widget: "datetime" }
+      - { label: "标签", name: "tags", widget: "list", required: false }
+      - { label: "分类", name: "categories", widget: "list", required: false }
+      - { label: "正文", name: "body", widget: "markdown" }
