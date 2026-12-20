@@ -2,7 +2,7 @@ backend:
   name: github
   repo: wqy123455/wqy123455.github.io 
   branch: main 
-  base_url: https://decap-proxy-wqy.wqy2011.workers.dev/
+  base_url: https://decap-proxy-wqy.wqy2011.workers.dev
   auth_endpoint: /auth
   client_id: Ov23libx8FKAhS0VRAJE
 
