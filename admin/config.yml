@@ -2,9 +2,9 @@ backend:
   name: github
   repo: wqy123455/wqy123455.github.io 
   branch: main 
-  base_url: https://decap-cms-oauth.netlify.app
+  base_url: https://decap-proxy-wqy.wqy2011.workers.dev/
   auth_endpoint: /auth
-  client_id: Ov23lixQ3tbNXs4Szieg
+  client_id: Ov23libx8FKAhS0VRAJE
 
 media_folder: "source/images" 
 public_folder: "/images" 
