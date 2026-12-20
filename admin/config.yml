@@ -6,8 +6,8 @@ backend:
   auth_endpoint: /auth
   client_id: Ov23lixQ3tbNXs4Szieg
 
-media_folder: "source/images" # 图片保存路径
-public_folder: "/images" # 图片访问路径
+media_folder: "source/images" 
+public_folder: "/images" 
 
 collections:
   - name: "posts"
